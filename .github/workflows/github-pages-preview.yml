@@ -19,7 +19,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - name: Check out preview branch
+      - name: Check out current preview branch
         uses: actions/checkout@v4
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -29,7 +29,7 @@ jobs:
         uses: actions/configure-pages@v5
         with:
           enablement: true
-      - name: Build static review site
+      - name: Build static preview from current source
         run: python .github/scripts/prepare-github-pages.py
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
