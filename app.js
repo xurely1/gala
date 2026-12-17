@@ -32,18 +32,18 @@ function escapeHtml(value) {
   }[char]));
 }
 function imageUrl(value) {
-  return '/' + String(value || '').replace(/^\\/+/, '');
+  return '/gala/' + String(value || '').replace(/^\\/+/, '').replace(/^gala\\//, '');
 }
 async function loadTemplates() {
   try {
-    const response = await fetch('/api/templates', { headers: { accept: 'application/json' } });
+    const response = await fetch('/gala/data/templates.json', { headers: { accept: 'application/json' } });
     if (!response.ok) throw new Error('catalogue offline');
     const data = await response.json();
     if (!data.success || !Array.isArray(data.templates) || !data.templates.length) throw new Error('no template rows');
     templates = data.templates.map(normalise);
   } catch {
     try {
-      const response = await fetch('/data/templates.json');
+      const response = await fetch('/gala/data/templates.json');
       templates = (await response.json()).map(normalise);
     } catch {
       templates = [];
@@ -95,7 +95,7 @@ function openPreview(template) {
   document.body.style.overflow = 'hidden';
   $('#previewComingSoon').addEventListener('click', () => {
     closePreview();
-    window.location.href = '/campaigns/';
+    window.location.href = '/gala/campaigns/';
   });
 }
 function closePreview() {
@@ -172,7 +172,7 @@ $('#templateGrid').addEventListener('click', event => {
   if (buy) startTemplateCheckout(buy.dataset.buy);
   if (freeUse) {
     notify('Free templates will be usable when campaign pages launch.');
-    window.location.href = '/campaigns/';
+    window.location.href = '/gala/campaigns/';
   }
 });
 $('#previewClose').addEventListener('click', closePreview);
@@ -207,17 +207,17 @@ async function loadBlogPreview() {
   const mount = $('#blogPreviewGrid');
   try {
     let rows = [];
-    const response = await fetch('/api/articles?limit=6');
+    const response = await fetch('/gala/data/articles.json');
     if (response.ok) {
       const data = await response.json();
       rows = data.articles || [];
     }
     if (!rows.length) {
-      const response = await fetch('/data/articles.json');
+      const response = await fetch('/gala/data/articles.json');
       rows = (await response.json()).slice(0, 6);
     }
     mount.innerHTML = rows.slice(0, 6).map(article =>
-      '<a class="blog-preview-card" href="/blog/' + encodeURIComponent(article.slug) + '/">' +
+      '<a class="blog-preview-card" href="/gala/blog/' + encodeURIComponent(article.slug) + '/">' +
       '<img src="' + escapeHtml(article.image) + '" alt="' + escapeHtml(article.imageAlt || article.title) + '" loading="lazy">' +
       '<div><small>' + escapeHtml(article.category) + '</small><h3>' + escapeHtml(article.title) +
       '</h3><p>' + escapeHtml(article.excerpt) + '</p></div></a>'
