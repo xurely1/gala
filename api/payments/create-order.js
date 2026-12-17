@@ -16,8 +16,9 @@ module.exports = async function handler(req, res) {
   const keySecret = process.env.RAZORPAY_KEY_SECRET;
   const enabled = process.env.RAZORPAY_CHECKOUT_ENABLED === 'true';
   const fulfilmentEnabled = process.env.TEMPLATE_FULFILMENT_ENABLED === 'true';
+  const testMode = typeof keyId === 'string' && keyId.startsWith('rzp_test_');
 
-  if (!keyId || !keySecret || !enabled || !fulfilmentEnabled) {
+  if (!keyId || !keySecret || !enabled || (!testMode && !fulfilmentEnabled)) {
     return send(res, 503, {
       success: false,
       code: 'CHECKOUT_COMING_SOON',
