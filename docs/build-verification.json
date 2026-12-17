@@ -1,0 +1,14 @@
+{
+  "templateCount": 25,
+  "freeCount": 2,
+  "paidCount": 23,
+  "paidPriceRange": [
+    29,
+    79
+  ],
+  "articleCount": 124,
+  "uniqueArticleSlugs": 124,
+  "imageAssetCount": 51,
+  "articlePages": 124,
+  "campaignPages": "coming_soon"
+}

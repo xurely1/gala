@@ -1,0 +1,19 @@
+{
+  "name": "galahub",
+  "version": "1.0.0",
+  "private": true,
+  "description": "GalaHub celebration campaign platform",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "mongodb": "6.18.0"
+  },
+  "scripts": {
+    "test": "node scripts/verify-site.js && node scripts/test-articles-api.js",
+    "seed:templates": "node scripts/seed-templates.js",
+    "db:indexes": "node scripts/ensure-indexes.js",
+    "seed:articles": "node scripts/seed-articles.js",
+    "seed:all": "npm run seed:templates && npm run seed:articles && npm run db:indexes"
+  }
+}

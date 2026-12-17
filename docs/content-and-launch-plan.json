@@ -1,0 +1,798 @@
+{
+  "site": "GalaHub",
+  "generatedOn": "2026-12-16",
+  "articleCount": 124,
+  "existingSearchConsoleUrlsKept": [
+    "christmas-gift-ideas-india",
+    "wedding-gift-card-message-ideas",
+    "onam-gift-ideas",
+    "wishlist-inspiration",
+    "engagement-party-planning-guide",
+    "what-is-shagun-meaning",
+    "wedding-invitation-message-whatsapp",
+    "indian-wedding-gift-ideas",
+    "unique-wedding-gifts-couples-who-have-everything",
+    "celebrate-parents-wedding-anniversary",
+    "birthday-wishlist-ideas",
+    "wedding-return-gift-ideas",
+    "wedding-gift-registry-india-guide",
+    "anniversary-party-decoration-ideas-budget",
+    "surprise-birthday-party-at-home",
+    "memorial-tribute-message-guide",
+    "thank-you-message-after-celebration",
+    "new-job-promotion-celebration-ideas",
+    "how-much-money-to-give-indian-wedding",
+    "thoughtful-gifting-guide",
+    "birthday-invitation-messages-whatsapp",
+    "graduation-wishlist-ideas",
+    "choose-celebration-venue-hyderabad",
+    "wedding-gift-budget-guide",
+    "indian-wedding-gift-etiquette",
+    "graduation-celebration-gift-ideas",
+    "birthday-gift-ideas-for-adults",
+    "how-to-create-celebration-budget",
+    "wedding-wishlist-ideas",
+    "create-personal-celebration-page",
+    "first-birthday-celebration-ideas-india",
+    "celebration-ideas",
+    "milestone-birthday-ideas",
+    "collect-rsvps-wedding-birthday-party"
+  ],
+  "freeTemplateIds": [
+    "birthday-bloom",
+    "keepsake"
+  ],
+  "paidTemplateCount": 23,
+  "paidPriceRangeINR": [
+    29,
+    79
+  ],
+  "campaignPages": "coming_soon",
+  "paymentCheckout": "disabled_until_provider_approval",
+  "articles": [
+    {
+      "slug": "christmas-gift-ideas-india",
+      "title": "Thoughtful Christmas Gift Ideas in India for Family and Friends",
+      "category": "Festivals",
+      "keyword": "christmas gift ideas india"
+    },
+    {
+      "slug": "wedding-gift-card-message-ideas",
+      "title": "Wedding Gift Card Messages: What to Write for Every Couple",
+      "category": "Weddings",
+      "keyword": "what to write in wedding gift card"
+    },
+    {
+      "slug": "onam-gift-ideas",
+      "title": "Onam Gift Ideas for Family, Friends and Hosts",
+      "category": "Festivals",
+      "keyword": "onam gift ideas"
+    },
+    {
+      "slug": "wishlist-inspiration",
+      "title": "Wishlist Ideas: How to Make a List People Can Actually Use",
+      "category": "Gifting",
+      "keyword": "wishlist ideas"
+    },
+    {
+      "slug": "engagement-party-planning-guide",
+      "title": "Engagement Party Planning Guide: A Warm Celebration Without the Stress",
+      "category": "Weddings",
+      "keyword": "engagement party planning guide"
+    },
+    {
+      "slug": "what-is-shagun-meaning",
+      "title": "What Is Shagun? Meaning, Traditions and Thoughtful Ways to Give",
+      "category": "Weddings",
+      "keyword": "shagun meaning"
+    },
+    {
+      "slug": "wedding-invitation-message-whatsapp",
+      "title": "Wedding Invitation Messages for WhatsApp: Warm, Clear Examples",
+      "category": "Weddings",
+      "keyword": "wedding invitation message whatsapp"
+    },
+    {
+      "slug": "indian-wedding-gift-ideas",
+      "title": "Indian Wedding Gift Ideas Beyond the Usual Choices",
+      "category": "Weddings",
+      "keyword": "indian wedding gift ideas"
+    },
+    {
+      "slug": "unique-wedding-gifts-couples-who-have-everything",
+      "title": "Unique Wedding Gifts for Couples Who Seem to Have Everything",
+      "category": "Weddings",
+      "keyword": "unique wedding gifts"
+    },
+    {
+      "slug": "celebrate-parents-wedding-anniversary",
+      "title": "How to Celebrate Your Parents’ Wedding Anniversary Thoughtfully",
+      "category": "Anniversaries",
+      "keyword": "what to do for parents anniversary"
+    },
+    {
+      "slug": "birthday-wishlist-ideas",
+      "title": "Birthday Wishlist Ideas for Every Age, Interest and Budget",
+      "category": "Birthdays",
+      "keyword": "birthday wishlist ideas"
+    },
+    {
+      "slug": "wedding-return-gift-ideas",
+      "title": "Wedding Return Gift Ideas Guests Will Genuinely Appreciate",
+      "category": "Weddings",
+      "keyword": "wedding return gift ideas"
+    },
+    {
+      "slug": "wedding-gift-registry-india-guide",
+      "title": "Wedding Gift Registry in India: A Practical Guide for Couples and Guests",
+      "category": "Weddings",
+      "keyword": "wedding gift registry india"
+    },
+    {
+      "slug": "anniversary-party-decoration-ideas-budget",
+      "title": "Anniversary Party Decoration Ideas on a Budget",
+      "category": "Anniversaries",
+      "keyword": "anniversary party ideas on a budget"
+    },
+    {
+      "slug": "surprise-birthday-party-at-home",
+      "title": "How to Plan a Surprise Birthday Party at Home",
+      "category": "Birthdays",
+      "keyword": "surprise birthday party at home"
+    },
+    {
+      "slug": "memorial-tribute-message-guide",
+      "title": "Memorial Tribute Messages: Gentle Words for Remembering Someone",
+      "category": "Remembrance",
+      "keyword": "memorial tribute message"
+    },
+    {
+      "slug": "thank-you-message-after-celebration",
+      "title": "Thank-You Messages After a Celebration: Notes That Feel Personal",
+      "category": "Planning",
+      "keyword": "thank you message after celebration"
+    },
+    {
+      "slug": "new-job-promotion-celebration-ideas",
+      "title": "New Job and Promotion Celebration Ideas That Feel Meaningful",
+      "category": "Milestones",
+      "keyword": "job promotion celebration ideas"
+    },
+    {
+      "slug": "how-much-money-to-give-indian-wedding",
+      "title": "How Much Money Should You Give at an Indian Wedding?",
+      "category": "Weddings",
+      "keyword": "how much money to give indian wedding"
+    },
+    {
+      "slug": "thoughtful-gifting-guide",
+      "title": "A Thoughtful Gifting Guide: Choose Presents That Feel Personal",
+      "category": "Gifting",
+      "keyword": "thoughtful gifting"
+    },
+    {
+      "slug": "birthday-invitation-messages-whatsapp",
+      "title": "Birthday Invitation Messages for WhatsApp: Short and Friendly Templates",
+      "category": "Birthdays",
+      "keyword": "birthday invitation text message"
+    },
+    {
+      "slug": "graduation-wishlist-ideas",
+      "title": "Graduation Wishlist Ideas for the Next Chapter",
+      "category": "Milestones",
+      "keyword": "graduation wishlist ideas"
+    },
+    {
+      "slug": "choose-celebration-venue-hyderabad",
+      "title": "How to Choose a Celebration Venue in Hyderabad",
+      "category": "Planning",
+      "keyword": "celebration venue hyderabad"
+    },
+    {
+      "slug": "wedding-gift-budget-guide",
+      "title": "Wedding Gift Budget Guide: How to Give Generously Without Overspending",
+      "category": "Weddings",
+      "keyword": "wedding gift budget"
+    },
+    {
+      "slug": "indian-wedding-gift-etiquette",
+      "title": "Indian Wedding Gift Etiquette: A Respectful Guide for Guests",
+      "category": "Weddings",
+      "keyword": "wedding gift etiquette"
+    },
+    {
+      "slug": "graduation-celebration-gift-ideas",
+      "title": "Graduation Celebration Gift Ideas for Different Interests",
+      "category": "Milestones",
+      "keyword": "graduation celebration gift ideas"
+    },
+    {
+      "slug": "birthday-gift-ideas-for-adults",
+      "title": "Birthday Gift Ideas for Adults: Personal, Practical and Fun",
+      "category": "Birthdays",
+      "keyword": "birthday gift ideas for adults"
+    },
+    {
+      "slug": "how-to-create-celebration-budget",
+      "title": "How to Create a Celebration Budget That Actually Works",
+      "category": "Planning",
+      "keyword": "celebration budget"
+    },
+    {
+      "slug": "wedding-wishlist-ideas",
+      "title": "Wedding Wishlist Ideas: Build a Helpful List for Your Guests",
+      "category": "Weddings",
+      "keyword": "wedding wishlist ideas"
+    },
+    {
+      "slug": "create-personal-celebration-page",
+      "title": "How to Create a Personal Celebration Page: What to Prepare First",
+      "category": "Community & Giving",
+      "keyword": "create personal celebration page"
+    },
+    {
+      "slug": "first-birthday-celebration-ideas-india",
+      "title": "First Birthday Celebration Ideas in India for a Joyful Family Day",
+      "category": "Baby & Family",
+      "keyword": "first birthday celebration ideas india"
+    },
+    {
+      "slug": "celebration-ideas",
+      "title": "Celebration Ideas for Moments Big and Small",
+      "category": "Planning",
+      "keyword": "celebration ideas"
+    },
+    {
+      "slug": "milestone-birthday-ideas",
+      "title": "Milestone Birthday Ideas for 18th, 21st, 30th, 40th and Beyond",
+      "category": "Birthdays",
+      "keyword": "milestone birthday ideas"
+    },
+    {
+      "slug": "collect-rsvps-wedding-birthday-party",
+      "title": "How to Collect RSVPs for a Wedding or Birthday Party",
+      "category": "Planning",
+      "keyword": "collect rsvps wedding birthday party"
+    },
+    {
+      "slug": "wedding-gifts-under-1000-india",
+      "title": "Wedding Gift Ideas Under ₹1,000 in India",
+      "category": "Weddings",
+      "keyword": "wedding gifts under 1000 india"
+    },
+    {
+      "slug": "gifts-for-couples-who-love-travel",
+      "title": "Wedding Gifts for Couples Who Love to Travel",
+      "category": "Weddings",
+      "keyword": "gifts for couples who love travel"
+    },
+    {
+      "slug": "eco-friendly-indian-wedding-favours",
+      "title": "Eco-Friendly Indian Wedding Favour Ideas Guests Can Use",
+      "category": "Weddings",
+      "keyword": "eco friendly indian wedding favours"
+    },
+    {
+      "slug": "wedding-gifts-long-distance-friends",
+      "title": "Wedding Gifts for Friends You Cannot Celebrate With in Person",
+      "category": "Weddings",
+      "keyword": "wedding gifts long distance friends"
+    },
+    {
+      "slug": "wedding-gifts-second-marriage",
+      "title": "Thoughtful Wedding Gifts for a Second Marriage",
+      "category": "Weddings",
+      "keyword": "wedding gifts second marriage"
+    },
+    {
+      "slug": "destination-wedding-guest-gift-guide",
+      "title": "Destination Wedding Guest Gift Guide: Practical Choices for Travel",
+      "category": "Weddings",
+      "keyword": "destination wedding guest gift guide"
+    },
+    {
+      "slug": "gifts-for-intimate-wedding",
+      "title": "Wedding Gift Ideas for an Intimate Celebration",
+      "category": "Weddings",
+      "keyword": "gifts for intimate wedding"
+    },
+    {
+      "slug": "newlywed-first-home-gifts",
+      "title": "Thoughtful Gifts for Newlyweds Setting Up Their First Home",
+      "category": "Weddings",
+      "keyword": "newlywed first home gifts"
+    },
+    {
+      "slug": "wedding-group-gift-guide",
+      "title": "How to Organise a Group Wedding Gift Without Confusion",
+      "category": "Weddings",
+      "keyword": "group wedding gift ideas"
+    },
+    {
+      "slug": "indian-wedding-gifts-colleagues",
+      "title": "Indian Wedding Gift Ideas for a Colleague or Manager",
+      "category": "Weddings",
+      "keyword": "indian wedding gift for colleague"
+    },
+    {
+      "slug": "wedding-card-message-sibling",
+      "title": "Wedding Card Messages for a Brother or Sister",
+      "category": "Weddings",
+      "keyword": "wedding card message for sibling"
+    },
+    {
+      "slug": "short-wedding-wishes-couple",
+      "title": "Short Wedding Wishes for a Couple: Simple Lines That Feel Sincere",
+      "category": "Weddings",
+      "keyword": "short wedding wishes for couple"
+    },
+    {
+      "slug": "wedding-wishes-funny-kind",
+      "title": "Funny Wedding Wishes That Stay Warm and Respectful",
+      "category": "Weddings",
+      "keyword": "funny wedding wishes"
+    },
+    {
+      "slug": "wedding-gifts-interfaith-couples",
+      "title": "Wedding Gift Ideas for Interfaith and Intercultural Couples",
+      "category": "Weddings",
+      "keyword": "wedding gifts interfaith couple"
+    },
+    {
+      "slug": "wedding-gifts-for-parents",
+      "title": "Wedding Gift Ideas for Parents of the Couple",
+      "category": "Weddings",
+      "keyword": "wedding gifts for parents of couple"
+    },
+    {
+      "slug": "wedding-favours-budget",
+      "title": "Wedding Return Gifts on a Budget: Useful Ideas for Every Guest",
+      "category": "Weddings",
+      "keyword": "wedding return gifts under budget"
+    },
+    {
+      "slug": "wedding-guest-experience-guide",
+      "title": "How to Make Wedding Guests Feel Welcome and Included",
+      "category": "Weddings",
+      "keyword": "wedding guest experience ideas"
+    },
+    {
+      "slug": "eighteenth-birthday-ideas",
+      "title": "18th Birthday Celebration Ideas for a Meaningful Milestone",
+      "category": "Birthdays",
+      "keyword": "18th birthday celebration ideas"
+    },
+    {
+      "slug": "twenty-first-birthday-ideas",
+      "title": "21st Birthday Celebration Ideas for Friends and Family",
+      "category": "Birthdays",
+      "keyword": "21st birthday celebration ideas"
+    },
+    {
+      "slug": "thirtieth-birthday-celebration",
+      "title": "30th Birthday Celebration Ideas That Feel Like You",
+      "category": "Birthdays",
+      "keyword": "30th birthday celebration ideas"
+    },
+    {
+      "slug": "fortieth-birthday-low-key",
+      "title": "Low-Key 40th Birthday Ideas for People Who Prefer Intimate Gatherings",
+      "category": "Birthdays",
+      "keyword": "low key 40th birthday ideas"
+    },
+    {
+      "slug": "fiftieth-birthday-family",
+      "title": "50th Birthday Celebration Ideas for a Family Gathering",
+      "category": "Birthdays",
+      "keyword": "50th birthday family celebration ideas"
+    },
+    {
+      "slug": "surprise-birthday-partner",
+      "title": "Surprise Birthday Ideas for a Partner That Feel Personal",
+      "category": "Birthdays",
+      "keyword": "surprise birthday ideas for partner"
+    },
+    {
+      "slug": "adult-birthday-party-games",
+      "title": "Birthday Party Games for Adults That Help Guests Mix Naturally",
+      "category": "Birthdays",
+      "keyword": "birthday party games adults"
+    },
+    {
+      "slug": "kids-birthday-return-gifts",
+      "title": "Kids’ Birthday Return Gift Ideas That Are Useful and Low-Waste",
+      "category": "Birthdays",
+      "keyword": "kids birthday return gifts"
+    },
+    {
+      "slug": "birthday-gifts-friends-hobbies",
+      "title": "Birthday Gifts for Friends Based on Their Hobbies",
+      "category": "Birthdays",
+      "keyword": "birthday gifts for friends hobbies"
+    },
+    {
+      "slug": "virtual-birthday-celebration",
+      "title": "How to Host a Virtual Birthday Celebration That Feels Close",
+      "category": "Birthdays",
+      "keyword": "virtual birthday celebration ideas"
+    },
+    {
+      "slug": "first-anniversary-ideas",
+      "title": "First Wedding Anniversary Ideas for a Thoughtful Celebration",
+      "category": "Anniversaries",
+      "keyword": "first wedding anniversary ideas"
+    },
+    {
+      "slug": "tenth-anniversary-ideas",
+      "title": "10th Wedding Anniversary Ideas to Mark a Decade Together",
+      "category": "Anniversaries",
+      "keyword": "10th wedding anniversary ideas"
+    },
+    {
+      "slug": "silver-jubilee-anniversary",
+      "title": "Silver Jubilee Anniversary Celebration Ideas for 25 Years",
+      "category": "Anniversaries",
+      "keyword": "25th wedding anniversary celebration ideas"
+    },
+    {
+      "slug": "golden-jubilee-anniversary",
+      "title": "Golden Jubilee Anniversary Ideas for 50 Years Together",
+      "category": "Anniversaries",
+      "keyword": "50th wedding anniversary ideas"
+    },
+    {
+      "slug": "anniversary-gifts-parents",
+      "title": "Anniversary Gift Ideas for Parents from Adult Children",
+      "category": "Anniversaries",
+      "keyword": "anniversary gifts for parents"
+    },
+    {
+      "slug": "long-distance-anniversary",
+      "title": "Long-Distance Anniversary Ideas for Couples in Different Cities",
+      "category": "Anniversaries",
+      "keyword": "long distance anniversary ideas"
+    },
+    {
+      "slug": "anniversary-dinner-at-home",
+      "title": "How to Plan a Romantic Anniversary Dinner at Home",
+      "category": "Anniversaries",
+      "keyword": "anniversary dinner at home ideas"
+    },
+    {
+      "slug": "vow-renewal-planning-guide",
+      "title": "Vow Renewal Planning Guide: A Personal Celebration at Any Scale",
+      "category": "Anniversaries",
+      "keyword": "vow renewal planning guide"
+    },
+    {
+      "slug": "baby-shower-invitation-wording",
+      "title": "Baby Shower Invitation Wording: Warm Examples for Every Guest Group",
+      "category": "Baby & Family",
+      "keyword": "baby shower invitation wording"
+    },
+    {
+      "slug": "baby-shower-return-gifts",
+      "title": "Baby Shower Return Gift Ideas Guests Can Use",
+      "category": "Baby & Family",
+      "keyword": "baby shower return gift ideas"
+    },
+    {
+      "slug": "naming-ceremony-planning",
+      "title": "Naming Ceremony Planning: A Gentle Checklist for Families",
+      "category": "Baby & Family",
+      "keyword": "naming ceremony planning checklist"
+    },
+    {
+      "slug": "first-birthday-budget-party",
+      "title": "First Birthday Party on a Budget: What to Prioritise",
+      "category": "Baby & Family",
+      "keyword": "first birthday party budget ideas"
+    },
+    {
+      "slug": "family-reunion-planning-checklist",
+      "title": "Family Reunion Planning Checklist for a Gathering Everyone Can Enjoy",
+      "category": "Baby & Family",
+      "keyword": "family reunion planning checklist"
+    },
+    {
+      "slug": "housewarming-pooja-invitation-gifts",
+      "title": "Housewarming Pooja Invitations and Gift Ideas for a New Home",
+      "category": "Baby & Family",
+      "keyword": "housewarming pooja invitation gifts"
+    },
+    {
+      "slug": "welcome-baby-gift-hamper",
+      "title": "How to Build a Welcome-Baby Gift Hamper Thoughtfully",
+      "category": "Baby & Family",
+      "keyword": "welcome baby gift hamper"
+    },
+    {
+      "slug": "new-parent-thoughtful-gifts",
+      "title": "Thoughtful Gifts for New Parents That Go Beyond Baby Products",
+      "category": "Baby & Family",
+      "keyword": "thoughtful gifts for new parents"
+    },
+    {
+      "slug": "retirement-celebration-guide",
+      "title": "Retirement Celebration Ideas for a Meaningful New Chapter",
+      "category": "Milestones",
+      "keyword": "retirement celebration ideas"
+    },
+    {
+      "slug": "graduation-party-checklist",
+      "title": "Graduation Party Checklist: From Guest List to the Final Photo",
+      "category": "Milestones",
+      "keyword": "graduation party checklist"
+    },
+    {
+      "slug": "graduation-gift-for-student",
+      "title": "Graduation Gifts for Students Starting Their Next Chapter",
+      "category": "Milestones",
+      "keyword": "graduation gift for student"
+    },
+    {
+      "slug": "new-home-celebration-planning",
+      "title": "New Home Celebration Ideas for a Warm Housewarming",
+      "category": "Milestones",
+      "keyword": "new home celebration ideas"
+    },
+    {
+      "slug": "first-salary-gift-ideas",
+      "title": "First Salary Gift Ideas to Mark a Meaningful Personal Milestone",
+      "category": "Milestones",
+      "keyword": "first salary gift ideas"
+    },
+    {
+      "slug": "farewell-party-for-colleague",
+      "title": "Farewell Party Ideas for a Colleague That Feel Genuine",
+      "category": "Milestones",
+      "keyword": "farewell party ideas colleague"
+    },
+    {
+      "slug": "achievement-celebration-ideas",
+      "title": "How to Celebrate a Personal Achievement Without Overspending",
+      "category": "Milestones",
+      "keyword": "achievement celebration ideas"
+    },
+    {
+      "slug": "diwali-gifts-family",
+      "title": "Diwali Gift Ideas for Family That Feel Thoughtful and Useful",
+      "category": "Festivals",
+      "keyword": "diwali gifts for family"
+    },
+    {
+      "slug": "diwali-gifts-colleagues",
+      "title": "Diwali Gift Ideas for Colleagues and Work Teams",
+      "category": "Festivals",
+      "keyword": "diwali gifts for colleagues"
+    },
+    {
+      "slug": "eid-gifts-family",
+      "title": "Eid Gift Ideas for Family and Friends: Personal and Practical Choices",
+      "category": "Festivals",
+      "keyword": "eid gifts for family"
+    },
+    {
+      "slug": "raksha-bandhan-long-distance",
+      "title": "Raksha Bandhan Ideas for Siblings Who Live Far Apart",
+      "category": "Festivals",
+      "keyword": "raksha bandhan long distance ideas"
+    },
+    {
+      "slug": "holi-celebration-gifts",
+      "title": "Holi Celebration Ideas and Gifts for a Safe, Joyful Gathering",
+      "category": "Festivals",
+      "keyword": "holi celebration gifts"
+    },
+    {
+      "slug": "pongal-gift-ideas",
+      "title": "Pongal Gift Ideas That Celebrate Home, Food and Gratitude",
+      "category": "Festivals",
+      "keyword": "pongal gift ideas"
+    },
+    {
+      "slug": "ugadi-greetings-family",
+      "title": "Ugadi Greetings and Gift Ideas for a Fresh Beginning",
+      "category": "Festivals",
+      "keyword": "ugadi greetings and gift ideas"
+    },
+    {
+      "slug": "navratri-host-gifts",
+      "title": "Navratri Host Gift Ideas for Garba Nights and Family Gatherings",
+      "category": "Festivals",
+      "keyword": "navratri host gift ideas"
+    },
+    {
+      "slug": "christmas-gifts-neighbours",
+      "title": "Christmas Gift Ideas for Neighbours and People Who Make a Community",
+      "category": "Festivals",
+      "keyword": "christmas gifts for neighbours"
+    },
+    {
+      "slug": "year-end-host-gifts",
+      "title": "Year-End Party Host Gift Ideas That Are Easy to Bring Along",
+      "category": "Festivals",
+      "keyword": "year end party host gifts"
+    },
+    {
+      "slug": "celebration-checklist-30-days",
+      "title": "The 30-Day Celebration Planning Checklist",
+      "category": "Planning",
+      "keyword": "30 day celebration planning checklist"
+    },
+    {
+      "slug": "celebration-budget-calculator-guide",
+      "title": "How to Build a Celebration Budget: A Simple Planning Formula",
+      "category": "Planning",
+      "keyword": "celebration budget calculator"
+    },
+    {
+      "slug": "small-party-food-planning",
+      "title": "How Much Food to Plan for a Small Party",
+      "category": "Planning",
+      "keyword": "small party food planning"
+    },
+    {
+      "slug": "celebration-invitation-guest-list",
+      "title": "How to Build a Celebration Guest List Without Leaving People Out",
+      "category": "Planning",
+      "keyword": "celebration guest list tips"
+    },
+    {
+      "slug": "flower-decoration-party-ideas",
+      "title": "Flower Decoration Ideas for a Celebration on Any Budget",
+      "category": "Planning",
+      "keyword": "flower decoration ideas party"
+    },
+    {
+      "slug": "budget-friendly-venues-hyderabad",
+      "title": "Budget-Friendly Celebration Venue Ideas in Hyderabad",
+      "category": "Planning",
+      "keyword": "budget friendly celebration venues hyderabad"
+    },
+    {
+      "slug": "hybrid-celebration-planning",
+      "title": "How to Plan a Hybrid Celebration for Guests Near and Far",
+      "category": "Planning",
+      "keyword": "hybrid celebration planning"
+    },
+    {
+      "slug": "sustainable-party-checklist",
+      "title": "Sustainable Celebration Planning: A Practical Checklist",
+      "category": "Planning",
+      "keyword": "sustainable celebration planning"
+    },
+    {
+      "slug": "after-party-thank-you-note",
+      "title": "After-Party Thank-You Notes: What to Say the Next Day",
+      "category": "Planning",
+      "keyword": "after party thank you note"
+    },
+    {
+      "slug": "gifts-for-someone-who-has-everything",
+      "title": "Gift Ideas for Someone Who Says They Need Nothing",
+      "category": "Gifting",
+      "keyword": "gifts for someone who has everything"
+    },
+    {
+      "slug": "new-home-wishlist-ideas",
+      "title": "New Home Wishlist Ideas for a First Apartment or Family Home",
+      "category": "Gifting",
+      "keyword": "new home wishlist ideas"
+    },
+    {
+      "slug": "online-group-gift-etiquette",
+      "title": "Online Group Gift Etiquette: Invite, Collect and Thank People Respectfully",
+      "category": "Community & Giving",
+      "keyword": "online group gift etiquette"
+    },
+    {
+      "slug": "how-to-set-group-gift-budget",
+      "title": "How to Set a Fair Budget for a Group Gift",
+      "category": "Community & Giving",
+      "keyword": "group gift budget"
+    },
+    {
+      "slug": "personalised-photo-gift-ideas",
+      "title": "Personalised Photo Gift Ideas That Turn Memories into Keepsakes",
+      "category": "Gifting",
+      "keyword": "personalised photo gift ideas"
+    },
+    {
+      "slug": "digital-gift-message-ideas",
+      "title": "Digital Gift Message Ideas for Birthdays, Weddings and Milestones",
+      "category": "Gifting",
+      "keyword": "digital gift message ideas"
+    },
+    {
+      "slug": "gift-when-cannot-attend",
+      "title": "What to Gift When You Cannot Attend a Celebration",
+      "category": "Gifting",
+      "keyword": "gift when cannot attend celebration"
+    },
+    {
+      "slug": "community-celebration-fundraiser",
+      "title": "How to Plan a Community Celebration Fundraiser Responsibly",
+      "category": "Community & Giving",
+      "keyword": "community celebration fundraiser"
+    },
+    {
+      "slug": "fundraiser-page-story-writing",
+      "title": "How to Write a Clear Story for a Fundraising Page",
+      "category": "Community & Giving",
+      "keyword": "fundraiser page story writing"
+    },
+    {
+      "slug": "community-campaign-transparency",
+      "title": "How to Keep a Community Giving Campaign Transparent",
+      "category": "Community & Giving",
+      "keyword": "community campaign transparency"
+    },
+    {
+      "slug": "invite-wider-circle-support-cause",
+      "title": "How to Invite a Wider Circle to Support a Cause Respectfully",
+      "category": "Community & Giving",
+      "keyword": "invite people support a cause"
+    },
+    {
+      "slug": "memorial-gathering-planning",
+      "title": "How to Plan a Memorial Gathering with Care",
+      "category": "Remembrance",
+      "keyword": "memorial gathering planning"
+    },
+    {
+      "slug": "celebration-of-life-ideas",
+      "title": "Celebration of Life Ideas That Honour a Person’s Story",
+      "category": "Remembrance",
+      "keyword": "celebration of life ideas"
+    },
+    {
+      "slug": "sympathy-message-wording",
+      "title": "Sympathy Message Wording: Gentle Examples When Words Are Hard",
+      "category": "Remembrance",
+      "keyword": "sympathy message examples"
+    },
+    {
+      "slug": "memorial-contributions-support",
+      "title": "Memorial Contributions: How to Support a Family with Care",
+      "category": "Remembrance",
+      "keyword": "memorial contributions support family"
+    },
+    {
+      "slug": "group-trip-gift-ideas",
+      "title": "Group Trip Gift Ideas for Friends and Families Planning Together",
+      "category": "Travel",
+      "keyword": "group trip gift ideas"
+    },
+    {
+      "slug": "family-reunion-destination-planning",
+      "title": "How to Choose a Destination for a Family Reunion",
+      "category": "Travel",
+      "keyword": "family reunion destination ideas"
+    },
+    {
+      "slug": "engagement-gift-ideas-couple",
+      "title": "Engagement Gift Ideas for Couples Starting Their Wedding Journey",
+      "category": "Weddings",
+      "keyword": "engagement gift ideas couple"
+    },
+    {
+      "slug": "bridal-shower-planning-guide",
+      "title": "Bridal Shower Planning Guide: A Celebration That Feels Personal",
+      "category": "Weddings",
+      "keyword": "bridal shower planning guide"
+    },
+    {
+      "slug": "retirement-gift-etiquette",
+      "title": "Retirement Gift Etiquette: Thoughtful Ways to Thank a Colleague",
+      "category": "Milestones",
+      "keyword": "retirement gift etiquette"
+    },
+    {
+      "slug": "new-job-announcement-messages",
+      "title": "New Job Announcement Messages: Share the News with Warmth",
+      "category": "Milestones",
+      "keyword": "new job announcement message"
+    }
+  ]
+}

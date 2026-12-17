@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="GalaHub">
+<rect width="64" height="64" rx="16" fill="#002858"/>
+<path d="M46 23a18 18 0 1 0 1 17" fill="none" stroke="#E8A848" stroke-width="5" stroke-linecap="round"/>
+<path d="M45 40H32" fill="none" stroke="#E8A848" stroke-width="5" stroke-linecap="round"/>
+<path d="M44 9c-5 2-7 6-7 11 5-2 8-5 7-11Z" fill="#008878"/>
+<path d="M53 14c-5-1-9 1-12 5 5 1 9 0 12-5Z" fill="#A00870"/>
+<circle cx="54" cy="8" r="3" fill="#E8A848"/>
+</svg>
