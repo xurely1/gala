@@ -35,7 +35,8 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A -- '*.html' '*.js' '*.css' 'data/*.json' '.nojekyll'
+          git rm -r --cached --ignore-unmatch _site
+          git add -A -- . ':!_site/**'
           if git diff --cached --quiet; then
             echo "Preview source already uses the GitHub Pages base path."
           else
