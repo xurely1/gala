@@ -1,0 +1,41 @@
+name: Unzip GalaHub source into repository
+
+on:
+  push:
+    branches:
+      - github-pages-preview
+    paths:
+      - UNZIP_GITHUB_SOURCE
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gala-unzip-source
+  cancel-in-progress: false
+
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out preview branch
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Extract website source
+        run: python .github/scripts/unzip-source.py
+      - name: Commit extracted website files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git reset --quiet -- .github
+          if git diff --cached --quiet; then
+            echo "No source changes to commit."
+            exit 0
+          fi
+          git commit -m "Extract GalaHub website source from ZIP"
+          git push origin HEAD:github-pages-preview
