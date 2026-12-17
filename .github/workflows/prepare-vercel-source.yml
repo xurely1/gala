@@ -1,0 +1,39 @@
+name: Prepare GalaHub for Vercel
+
+on:
+  push:
+    branches:
+      - vercel-production
+    paths:
+      - PREPARE_VERCEL_SOURCE
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: galahub-vercel-source
+  cancel-in-progress: false
+
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Extract and prepare production source
+        run: python .github/scripts/prepare-vercel-source.py
+      - name: Commit prepared source
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git reset --quiet -- .github
+          if git diff --cached --quiet; then
+            echo "No source changes to commit."
+            exit 0
+          fi
+          git commit -m "Prepare GalaHub production source and campaign teaser"
+          git push origin HEAD:vercel-production
