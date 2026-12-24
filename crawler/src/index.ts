@@ -41,7 +41,7 @@ const dateIso = (value: unknown): string | null => {
   return Number.isNaN(d.getTime()) ? null : d.toISOString();
 };
 
-async function extractEvents(page: any, pageUrl: string): Promise<EventRecord[]> {
+async function extractEvents(page: any, pageUrl: string): Promise<any[]> {
   return await page.evaluate(({ pageUrl }) => {
     const out: any[] = [];
     const seen = new Set<string>();
