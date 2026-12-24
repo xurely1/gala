@@ -1,0 +1,37 @@
+name: GalaHub Event Discovery
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 */4 * * *"
+concurrency:
+  group: galahub-event-discovery
+  cancel-in-progress: false
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: crawler/package.json
+      - name: Install dependencies
+        working-directory: crawler
+        run: npm install
+      - name: Install Chromium
+        working-directory: crawler
+        run: npx playwright install --with-deps chromium
+      - name: Type-check
+        working-directory: crawler
+        run: npm run check
+      - name: Run discovery
+        working-directory: crawler
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          MAX_PAGES_PER_SOURCE: "30"
+          MAX_SOURCES_PER_RUN: "10"
+          CRAWL_TIMEOUT_MS: "25000"
+        run: npm start
