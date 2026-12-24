@@ -90,6 +90,34 @@ async function extractEvents(page: any, pageUrl: string): Promise<EventRecord[]>
   }, { pageUrl });
 }
 
+type RobotsRule = { allow: boolean; path: string };
+async function loadRobots(origin: string): Promise<RobotsRule[]> {
+  const url = new URL("/robots.txt", origin);
+  const response = await fetch(url, { headers: { "User-Agent": "GalaHubDiscoveryBot/1.0" }, signal: AbortSignal.timeout(8000) });
+  if (response.status === 404) return [];
+  if (!response.ok) throw new Error(`robots.txt returned HTTP ${response.status}; refusing to crawl this source`);
+  const lines = (await response.text()).split(/\\r?\\n/);
+  const rules: RobotsRule[] = [];
+  let applies = false;
+  for (const raw of lines) {
+    const line = raw.split("#", 1)[0].trim();
+    if (!line || !line.includes(":")) continue;
+    const [keyRaw, ...rest] = line.split(":");
+    const key = keyRaw.trim().toLowerCase();
+    const value = rest.join(":").trim();
+    if (key === "user-agent") {
+      applies = value === "*" || /galahub/i.test(value);
+    } else if (applies && (key === "allow" || key === "disallow") && value) {
+      rules.push({ allow: key === "allow", path: value });
+    }
+  }
+  return rules;
+}
+function robotsAllows(pathname: string, rules: RobotsRule[]): boolean {
+  const matching = rules.filter(rule => pathname.startsWith(rule.path)).sort((a,b) => b.path.length-a.path.length);
+  return matching.length === 0 || matching[0].allow;
+}
+
 async function run() {
   const { data: sources, error } = await supabase.from("event_sources")
     .select("id,name,base_url")
@@ -111,14 +139,14 @@ async function run() {
 
     let pagesCrawled = 0;
     let eventsFound = 0;
-    const root = new URL(source.base_url);
+    const root = new URL(source.base_url);\n    let robotsRules: RobotsRule[];\n    try { robotsRules = await loadRobots(root.origin); } catch (e) {\n      await supabase.from("event_crawl_runs").update({ status: "skipped", error_message: String(e).slice(0,1000), completed_at: new Date().toISOString() }).eq("id", runRow.id);\n      log.warning(`Skipping ${source.name}: robots policy could not be checked`);\n      continue;\n    }
     const crawler = new PlaywrightCrawler({
       maxRequestsPerCrawl: env.MAX_PAGES_PER_SOURCE,
       requestHandlerTimeoutSecs: Math.ceil(env.CRAWL_TIMEOUT_MS / 1000),
       launchContext: { launchOptions: { headless: true } },
       preNavigationHooks: [async ({ request, page }) => {
         const u = new URL(request.url);
-        if (u.hostname !== root.hostname || !["http:", "https:"].includes(u.protocol)) throw new Error("Out-of-scope URL blocked");
+        if (u.hostname !== root.hostname || !["http:", "https:"].includes(u.protocol)) throw new Error("Out-of-scope URL blocked");\n        if (!robotsAllows(u.pathname, robotsRules)) throw new Error("Blocked by robots.txt");
         await page.setExtraHTTPHeaders({ "User-Agent": "GalaHubDiscoveryBot/1.0 (+https://galahub.in/crawler-info)" });
       }],
       requestHandler: async ({ request, page, enqueueLinks }) => {
