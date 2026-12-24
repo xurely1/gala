@@ -1,4 +1,4 @@
-import { PlaywrightCrawler, log } from "@crawlee/playwright";
+import { PlaywrightCrawler } from "@crawlee/playwright";
 import { createClient } from "@supabase/supabase-js";
 import { z } from "zod";
 
@@ -126,7 +126,7 @@ async function run() {
     .limit(env.MAX_SOURCES_PER_RUN);
   if (error) throw error;
   if (!sources?.length) {
-    log.info("No active sources with approved crawl permissions. Nothing crawled.");
+    console.log("No active sources with approved crawl permissions. Nothing crawled.");
     return;
   }
 
@@ -135,11 +135,11 @@ async function run() {
     const { data: runRow, error: runError } = await supabase.from("event_crawl_runs")
       .insert({ source_id: source.id, source_url: source.base_url, status: "running", started_at: started })
       .select("id").single();
-    if (runError) { log.error(`Could not create crawl run for ${source.name}: ${runError.message}`); continue; }
+    if (runError) { console.error(`Could not create crawl run for ${source.name}: ${runError.message}`); continue; }
 
     let pagesCrawled = 0;
     let eventsFound = 0;
-    const root = new URL(source.base_url);\n    let robotsRules: RobotsRule[];\n    try { robotsRules = await loadRobots(root.origin); } catch (e) {\n      await supabase.from("event_crawl_runs").update({ status: "skipped", error_message: String(e).slice(0,1000), completed_at: new Date().toISOString() }).eq("id", runRow.id);\n      log.warning(`Skipping ${source.name}: robots policy could not be checked`);\n      continue;\n    }
+    const root = new URL(source.base_url);\n    let robotsRules: RobotsRule[];\n    try { robotsRules = await loadRobots(root.origin); } catch (e) {\n      await supabase.from("event_crawl_runs").update({ status: "skipped", error_message: String(e).slice(0,1000), completed_at: new Date().toISOString() }).eq("id", runRow.id);\n      console.warn(`Skipping ${source.name}: robots policy could not be checked`);\n      continue;\n    }
     const crawler = new PlaywrightCrawler({
       maxRequestsPerCrawl: env.MAX_PAGES_PER_SOURCE,
       requestHandlerTimeoutSecs: Math.ceil(env.CRAWL_TIMEOUT_MS / 1000),
@@ -161,14 +161,14 @@ async function run() {
             city: clean(item.city), venue: clean(item.venue),
             starts_at: dateIso(item.startDate), date_tba: !dateIso(item.startDate),
             summary: clean(item.description), signal_status: "unconfirmed",
-            source_url: request.url, confidence: "unverified",
+            source_url: `${request.url}#event-${String(item.title).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 90)}`, confidence: "unverified",
             last_verified_at: new Date().toISOString(),
             booking_url: item.url && /^https?:\\/\\//i.test(item.url) ? item.url : null,
             published: false,
           };
           const { error: upsertError } = await supabase.from("events").upsert(record, { onConflict: "source_url", ignoreDuplicates: false });
           if (!upsertError) eventsFound++;
-          else log.warning(`Event upsert skipped: ${upsertError.message}`);
+          else console.warn(`Event upsert skipped: ${upsertError.message}`);
         }
         await enqueueLinks({
           strategy: "same-domain",
@@ -180,7 +180,7 @@ async function run() {
           },
         });
       },
-      failedRequestHandler: async ({ request }, error) => log.warning(`Failed ${request.url}: ${error.message}`),
+      failedRequestHandler: async ({ request }, error) => console.warn(`Failed ${request.url}: ${error.message}`),
     });
     try {
       await crawler.run([source.base_url]);
@@ -189,15 +189,15 @@ async function run() {
         completed_at: new Date().toISOString(),
       }).eq("id", runRow.id);
       await supabase.from("event_sources").update({ last_checked_at: new Date().toISOString() }).eq("id", source.id);
-      log.info(`Completed ${source.name}: ${pagesCrawled} pages, ${eventsFound} candidate events`);
+      console.log(`Completed ${source.name}: ${pagesCrawled} pages, ${eventsFound} candidate events`);
     } catch (e) {
       await supabase.from("event_crawl_runs").update({
         status: "failed", pages_crawled: pagesCrawled, events_found: eventsFound,
         error_message: String(e).slice(0, 1000), completed_at: new Date().toISOString(),
       }).eq("id", runRow.id);
-      log.error(`Source failed ${source.name}: ${String(e)}`);
+      console.error(`Source failed ${source.name}: ${String(e)}`);
     }
   }
 }
 
-run().catch((e) => { log.error(String(e)); process.exit(1); });
+run().catch((e) => { console.error(String(e)); process.exit(1); });
